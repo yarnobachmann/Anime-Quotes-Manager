@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anime Quote Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="bar">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">語録</span>
+      <span class="brand-name">Anime<br>Quote<br>Manager</span>
+    </div>
+    <nav>
+      <button data-view="create">Create</button>
+      <button data-view="library">Library <span class="count" id="n-total"></span></button>
+    </nav>
+    <button id="theme" class="icon" title="Light or dark" aria-label="Light or dark"></button>
+  </header>
+  <main id="main"></main>
+  <div id="drop" hidden><p>Drop an image to read its quote</p></div>
+  <div id="progress" hidden role="status"></div>
+  <div id="toast" hidden role="status"></div>
+  <dialog id="dialog"></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
